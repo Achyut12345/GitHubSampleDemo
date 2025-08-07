@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "mbx8z4dw6MfhLgmSa+AHCiySeeremaUv+CPt92SNdCY=",
+  "Source": "OTTPlatform.API",
+  "BasePath": "_content/OTTPlatform.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
